@@ -1,4 +1,4 @@
-# 🌌 Galaga Clone Game (Built with Python + Pygame)
+# 🌌 Galaga55 Game (Built with Python + Pygame)
 
 Welcome to the **Galaga Clone Game** — a simple, fast-paced arcade shooter inspired by the classic Galaga experience. This project is developed in **Python using Pygame** and is perfect for beginners to explore game development!
 
